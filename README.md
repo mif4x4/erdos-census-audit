@@ -207,7 +207,7 @@ endings, `.gitattributes` set to `* -text`), so hashes survive a clone on any pl
 ## Citation
 
 **DOI: [10.5281/zenodo.24860711](https://doi.org/10.5281/zenodo.24860711)** (concept DOI, always resolves to the latest version).
-Version v1.0.0 is archived as [10.5281/zenodo.24860712](https://doi.org/10.5281/zenodo.24860712).
+Versions v1.0.0-v1.0.2 are archived; the latest (v1.0.2) is [10.5281/zenodo.24866265](https://doi.org/10.5281/zenodo.24866265).
 
 ## Related Audits & Citation
 
