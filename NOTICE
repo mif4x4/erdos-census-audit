@@ -1,0 +1,14 @@
+NOTICE
+
+mif4x4 - erdos-census-audit
+Copyright 2026 mif4x4
+
+This product includes material derived from the Erdos Problems census
+(https://www.erdosproblems.com and the teorth/erdosproblems repository).
+The source census is not redistributed here; data/ contains aggregated audit
+output and resolvable bibliographic identifiers only.
+
+The audit is conducted under the Codity framework, base specification v1.0.0,
+DOI 10.5281/zenodo.23681953.
+
+For the full license text, see the LICENSE file included with this distribution.

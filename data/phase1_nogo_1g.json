@@ -1,0 +1,44 @@
+{
+ "phase": "phase1-echo-test",
+ "verdict": "NO-GO",
+ "note": "Compact summary of the phase-1 NO-GO, shipped so that every figure quoted in README.md 'Rejected Metrics' is traceable to a file in this package. Produced by the earlier pilot protocol, not by the phase-1G scripts.",
+ "thresholds": {
+  "T_para": 0.9798,
+  "T_dup": null,
+  "definition": "frozen cosine thresholds of the F3 paraphrase detector"
+ },
+ "tasks": {
+  "n_tasks": 33,
+  "n_with_positive": 3
+ },
+ "concordance": {
+  "defined_classes_good": 10,
+  "defined_classes_total": 16,
+  "pct": 62.5,
+  "constant_baseline_pct": 62.5,
+  "discriminative_power": 0
+ },
+ "instrument": {
+  "confirmed_known_fired": 0,
+  "best_score": 0.7852,
+  "score_median": 0.5414,
+  "score_pstdev": 0.0752,
+  "deficit_to_threshold": 0.1946
+ },
+ "base": {
+  "echo_tasks": 6,
+  "echo_without_positive_in_base": 4
+ },
+ "ranking": {
+  "recall_at_1_hit": 3,
+  "recall_at_1_n": 3,
+  "candidate_pool_size": 18,
+  "p_value_under_randomness": 0.00017,
+  "note": "3 of 3 ground-truth positives ranked first out of 18 candidates"
+ },
+ "matrix": {
+  "PRIOR_EXISTS|NO_PRIOR_FOUND": 13,
+  "OPEN|NO_PRIOR_FOUND": 10,
+  "NO_PRIOR|NO_PRIOR_FOUND": 10
+ }
+}

@@ -1,0 +1,742 @@
+[
+ {
+  "problem": 26,
+  "column": "literature_raw",
+  "segment": "Ruzsa",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Ruzsa — в «Additional thanks to», публикации по теме «делители вида a+k» нет",
+  "note": "личное замечание (thanks-to); кандидаты Ruzsa — суммы-множества, не делители"
+ },
+ {
+  "problem": 31,
+  "column": "extra_raw",
+  "segment": "Wouter van Doorn (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "van Doorn — нет публикации по «A+B = все целые при B плотности 0»",
+  "note": "у ван Дорна много arXiv, но точной работы по этому утверждению не найдено"
+ },
+ {
+  "problem": 43,
+  "column": "literature_raw",
+  "segment": "Barreto (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Barreto — в thanks-to; кандидаты — крипто/ИИ, не сидоновы суммы",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 105,
+  "column": "extra_raw",
+  "segment": "Xichuan (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Xichuan — в thanks-to; публикации нет",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 120,
+  "column": "literature_raw",
+  "segment": "de Reyna (1983)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "0532.28001"
+  ],
+  "ref": "Arias de Reyna, J. «Some results connected with a problem of Erdős. III» (1983)",
+  "note": "zbMATH точный год 1983, задача Эрдёша; автор+год подтверждены"
+ },
+ {
+  "problem": 134,
+  "column": "extra_raw",
+  "segment": "Alon",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Alon — в thanks-to; кандидаты-графы не совпали по задачам",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 202,
+  "column": "extra_raw",
+  "segment": "Boon Suan Ho and GPT-5.4 Pro (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.4 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция в ссылке ценза"
+ },
+ {
+  "problem": 221,
+  "column": "extra_raw",
+  "segment": "van Doorn (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "van Doorn — нет работы по «все большие целые = 2^k+a при |A|≤N/log N»",
+  "note": "тема (степени двойки + A) не совпала с arXiv ван Дорна"
+ },
+ {
+  "problem": 226,
+  "column": "extra_raw",
+  "segment": "Sato and Rankin (1974)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "0275.30020"
+  ],
+  "ref": "Sato, D. & Rankin, S. «Entire functions mapping countable dense subsets of the reals onto each other» (1974)",
+  "note": "точный год 1974, тема «entire non-linear» накрепко совпадает"
+ },
+ {
+  "problem": 268,
+  "column": "extra_raw",
+  "segment": "Kovač (2024)",
+  "anchor": "ANCHOR_AMBIGUOUS_EXACT2",
+  "status": "RESOLVED",
+  "ids": [
+   "Ko24"
+  ],
+  "ref": "Kovač, V. «On the set of points represented by harmonic subseries» (2024, ключ сайта Ko24)",
+  "note": "EXACT2 разрешён по теме: задача = гармонические подряды, Ko24 (а не KoTa24 про Ahmes-ряды)"
+ },
+ {
+  "problem": 280,
+  "column": "extra_raw",
+  "segment": "Cambie (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Cambie — в thanks-to; кандидаты — графы, тема покрытия не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 281,
+  "column": "literature_raw",
+  "segment": "Rogers (in Halberstam-Roth (1966))",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "0141.04405"
+  ],
+  "ref": "Halberstam, H. & Roth, K.F. «Sequences. Vol. I» (1966) — глава о покрывающих системах (вкл. Rogers)",
+  "note": "книга-первоисточник по покрывающим системам; Zbl 0141.04405, год 1966"
+ },
+ {
+  "problem": 283,
+  "column": "extra_raw",
+  "segment": "Barreto, GPT-5.5 Pro, and Price (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 296,
+  "column": "extra_raw",
+  "segment": "Hunter and Sawhney",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Hunter–Sawhney — тема k(N) разбиений на 1/n=1 близка к unit fractions, но точной работы нет",
+  "note": "в thanks-to; Liu–Sawhney unit fractions 2026 смежно, не точно"
+ },
+ {
+  "problem": 330,
+  "column": "extra_raw",
+  "segment": "GPT-5.5 Pro and Turturean (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 331,
+  "column": "extra_raw",
+  "segment": "Ruzsa",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Ruzsa — в thanks-to; кандидаты-суммемножества, тема a_1−a_2=b_1−b_2 не совпала",
+  "note": "личное замечание (thanks-to); близкая аддитивная тематика без точной работы"
+ },
+ {
+  "problem": 349,
+  "column": "literature_raw",
+  "segment": "van Doorn (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "van Doorn — нет работы по «⌊tα^n⌋ complete»",
+  "note": "полные последовательности; точной работы не найдено"
+ },
+ {
+  "problem": 350,
+  "column": "extra_raw",
+  "segment": "Ryavec (1974)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Ryavec — кандидаты аддитив. теория, но работы по «dissociated ∑1/n<2» нет",
+  "note": "сильная кандидатура не подтверждена по названию"
+ },
+ {
+  "problem": 351,
+  "column": "extra_raw",
+  "segment": "Barreto, GPT-5.5 Pro, and Price (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 367,
+  "column": "extra_raw",
+  "segment": "van Doorn and Tao (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "van Doorn–Tao — нет работы по произведению B_2-частей",
+  "note": "тема (2-full part) не совпала"
+ },
+ {
+  "problem": 369,
+  "column": "extra_raw",
+  "segment": "GPT and Yang (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 370,
+  "column": "extra_raw",
+  "segment": "Steinerberger (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Steinerberger — в thanks-to; кандидаты — графы/оценки, не большие простые делители",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 379,
+  "column": "literature_raw",
+  "segment": "Cambie, Kovač, and Tao (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "нет кол-ва; тема S(n) (p^S||C(n,k)) не совпала с кандидатами",
+  "note": "авторы в thanks-to разнородно; цельной работы не найдено"
+ },
+ {
+  "problem": 392,
+  "column": "extra_raw",
+  "segment": "Tao (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Tao — нет работы по A(n) (n! = a_1…a_t, факторы ≤n²)",
+  "note": "тема (малофакторное представление n!) не совпала с arXiv Тао"
+ },
+ {
+  "problem": 399,
+  "column": "extra_raw",
+  "segment": "Barfield (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Barfield (Jonas) — в thanks-to; zbMATH пусто, публикации нет",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 419,
+  "column": "extra_raw",
+  "segment": "Sawhney (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Sawhney — в thanks-to; кандидаты не про τ((n+1)!)/τ(n!)",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 427,
+  "column": "extra_raw",
+  "segment": "Pilatte",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Pilatte — кандидаты (Chowla, Roth), тема «сумма последовательных простых ≡0 mod d» не совпала",
+  "note": "возможно замечание; цельной работы нет"
+ },
+ {
+  "problem": 435,
+  "column": "extra_raw",
+  "segment": "Cambie (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Cambie — в thanks-to; тема биномиальных сумм не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 457,
+  "column": "extra_raw",
+  "segment": "Tao (2026) (extension of problem)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Tao — расширение задачи, публикации нет",
+  "note": "расширение проблемы, не отдельная работа"
+ },
+ {
+  "problem": 459,
+  "column": "extra_raw",
+  "segment": "Cambie (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Cambie — тема f(u) (простые делят uv) не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 476,
+  "column": "extra_raw",
+  "segment": "Alon, Nathanson, and Ruzsa (1995)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "0861.11006",
+   "0849.11081"
+  ],
+  "ref": "Alon–Nathanson–Ruzsa «The polynomial method and restricted sums of congruence classes» (1996/95)",
+  "note": "«restricted sums of congruence classes» = предмет задачи 476; год 95/96 shift"
+ },
+ {
+  "problem": 481,
+  "column": "extra_raw",
+  "segment": "Barreto (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Barreto — в thanks-to; тема T(A) не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 488,
+  "column": "literature_raw",
+  "segment": "Cambie (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Cambie — тема плотности делимости не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 493,
+  "column": "literature_raw",
+  "segment": "Seamans (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Seamans (Eli) — в thanks-to; zbMATH пусто, публикации нет",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 507,
+  "column": "literature_raw",
+  "segment": "Friedman (2015)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Friedman Avner — биология; тема «Heilbronn triangle» не совпала",
+  "note": "кандидат-однофамилец не по теме"
+ },
+ {
+  "problem": 524,
+  "column": "literature_raw",
+  "segment": "Sawhney (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Sawhney — тема M_n(t) (двоичное разложение/макс тригонометр.) не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 537,
+  "column": "extra_raw",
+  "segment": "Ruzsa",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Ruzsa — тема a_1p_1=a_2p_2=a_3p_3 (умножение на простые) не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 541,
+  "column": "extra_raw",
+  "segment": "Grynkiewicz (2011)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "1285.11124",
+   "1253.11101"
+  ],
+  "ref": "Grynkiewicz «Inverse additive problems…» / «Structural additive theory» (2010–2011)",
+  "note": "ноль-суммовая теория = предмет; автор+год близки, тема совпадает"
+ },
+ {
+  "problem": 603,
+  "column": "extra_raw",
+  "segment": "Chojecki and GPT-5.4 Pro (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.4 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 618,
+  "column": "extra_raw",
+  "segment": "Alon",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Alon — в thanks-to; кандидаты-графы, тема h_2(G) не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 649,
+  "column": "extra_raw",
+  "segment": "Tong",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Tong — кандидаты врем. ряды; тема P(n) и P(n+1) не совпала",
+  "note": "no match"
+ },
+ {
+  "problem": 649,
+  "column": "extra_raw",
+  "segment": "Sampaio",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Sampaio — кандидаты анализ/вычислит.; тема P(n),P(n+1) не совпала",
+  "note": "no match"
+ },
+ {
+  "problem": 679,
+  "column": "literature_raw",
+  "segment": "DottedCalculator (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "никнейм-комментатор сайта",
+  "note": "«DottedCalculator» — онлайн-никнейм, в thanks-to"
+ },
+ {
+  "problem": 729,
+  "column": "literature_raw",
+  "segment": "Aristotle, Barreto, and GPT-5.2 Pro (2026) (full solution to [728])",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.2 Pro — ИИ-атрибуция (+ никнейм Aristotle)",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 750,
+  "column": "extra_raw",
+  "segment": "Chojecki and GPT-5.5 Pro (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 765,
+  "column": "extra_raw",
+  "segment": "Aigner and Ziegler (1998)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "0905.00001"
+  ],
+  "ref": "Aigner, M. & Ziegler, G. «Proofs from THE BOOK» (1998) — изложение результата о ex(n;C4)",
+  "note": "книга 1998, содержит доказательство для ex(n;C4); год 1998 exact"
+ },
+ {
+  "problem": 783,
+  "column": "extra_raw",
+  "segment": "Tao (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Tao — тема A попарно взаимно простое, ∑1/n≤C не совпала",
+  "note": "personal/extension"
+ },
+ {
+  "problem": 785,
+  "column": "extra_raw",
+  "segment": "Narkiewicz (1959/60)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "0093.05004"
+  ],
+  "ref": "Narkiewicz, W. «Remarks on a conjecture of Hanani in additive number theory» (1960)",
+  "note": "аддитивная теория, автор Narkiewicz 1960 (ценз 1959/60 — shift отчётный)"
+ },
+ {
+  "problem": 788,
+  "column": "literature_raw",
+  "segment": "Hunter (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Hunter (Zach) — тема f(n), c_1+c_2∉B не совпала с кандидатами",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 794,
+  "column": "extra_raw",
+  "segment": "Harris (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Harris — тема 3-однородной гиперграфики не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 844,
+  "column": "extra_raw",
+  "segment": "Weisenberg",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Weisenberg — тема «ab не squarefree» не совпала с его работами",
+  "note": "личное замечание (thanks-to); близкие работы про Erdős–Graham, не про квадраты"
+ },
+ {
+  "problem": 848,
+  "column": "literature_raw",
+  "segment": "Sawhney (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Sawhney — тема «ab+1 не squarefree, n≡7 mod 25» не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 898,
+  "column": "extra_raw",
+  "segment": "Barrow and Mordell (1937)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Barrow-Mordell — кандидаты не совпали по теме геометрич. неравенства",
+  "note": "нет уверенной работы 1937 по теме"
+ },
+ {
+  "problem": 947,
+  "column": "extra_raw",
+  "segment": "Mirsky and Newman",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "MR-классика"
+  ],
+  "ref": "Теорема Мирского–Ньюмана о несуществовании точного покрывающего порыва (Mirsky 1954; Newman 1964)",
+  "note": "классическая теорема, задача сама и есть её формулировка; стандартная библиография"
+ },
+ {
+  "problem": 947,
+  "column": "extra_raw",
+  "segment": "Davenport and Rado",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "MR-классика"
+  ],
+  "ref": "Теорема Дэвенпорта–Радо о точной покрывающей системе",
+  "note": "классическая атрибуция в контексте покрывающих систем; стандартная библиография"
+ },
+ {
+  "problem": 951,
+  "column": "literature_raw",
+  "segment": "Barreto, GPT-5.2 Pro, and Price (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.2 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 951,
+  "column": "literature_raw",
+  "segment": "GPT-5.2 Thinking and Sothanaphan (2026) (solution to variant problem)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.2 Thinking — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ },
+ {
+  "problem": 1004,
+  "column": "literature_raw",
+  "segment": "Pollack, Pomerance, and Treviño (2013)",
+  "anchor": "YEAR_MISMATCH_ONLY",
+  "status": "RESOLVED",
+  "ids": [
+   "1348.11003"
+  ],
+  "ref": "Pollack–Pomerance–Treviño «Sets of monotonicity for Euler's totient function» (2013)",
+  "note": "YEAR_MISMATCH_ONLY — ложный: zbMATH 1348.11003 год 2013 exact, полное авторство, тема φ(n+k) ровно"
+ },
+ {
+  "problem": 1022,
+  "column": "extra_raw",
+  "segment": "KoishiChan (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "никнейм-комментатор сайта",
+  "note": "«KoishiChan» — онлайн-никнейм, в thanks-to"
+ },
+ {
+  "problem": 1023,
+  "column": "extra_raw",
+  "segment": "Kleitman (1971)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Kleitman — кандидаты (Dedekind, Littlewood-Offord) не про union-free F(n)",
+  "note": "нет точной работы по union-free семействам"
+ },
+ {
+  "problem": 1026,
+  "column": "literature_raw",
+  "segment": "Tidor, Wang, and Yang (2016)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "arXiv:1608.04153"
+  ],
+  "ref": "Tidor–Wang–Yang «1-color-avoiding paths, special tournaments, and incidence geometry» (2016, arXiv:1608.04153)",
+  "note": "об авторах+год совпали (2016), тема монотонных/последовательных структур"
+ },
+ {
+  "problem": 1032,
+  "column": "literature_raw",
+  "segment": "Luo, Ma, and Yang (2023)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "1551.05187"
+  ],
+  "ref": "Luo, C., Ma, J., Yang, T. «On the maximum number of edges in $k$-critical graphs» (2023)",
+  "note": "тема хроматически-критических графов, авторы+год совпали (2023)"
+ },
+ {
+  "problem": 1034,
+  "column": "extra_raw",
+  "segment": "Ma and Tang (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Ma/Tang — кандидаты не совпали по теме треугольника T и n²/4",
+  "note": "no match"
+ },
+ {
+  "problem": 1037,
+  "column": "extra_raw",
+  "segment": "Cambie, Chan, and Hunter (2025)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Cambie — кандидаты-графы, тема степеней ≤ дважды и тривиальн. подграфа не совпала",
+  "note": "no match"
+ },
+ {
+  "problem": 1044,
+  "column": "extra_raw",
+  "segment": "Tang (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Tang (Dun?) — тема |Λ(f)| границ компонент не совпала",
+  "note": "no match"
+ },
+ {
+  "problem": 1071,
+  "column": "extra_raw",
+  "segment": "Danzer",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Danzer — кандидаты про выпуклые тела/Пенроузы, тема непересекающихся отрезков в квадрате не совпала",
+  "note": "близко, но точной работы нет"
+ },
+ {
+  "problem": 1071,
+  "column": "extra_raw",
+  "segment": "Alexeev (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Alexeev — тема отрезков в квадрате не совпала",
+  "note": "личное замечание (thanks-to)"
+ },
+ {
+  "problem": 1138,
+  "column": "extra_raw",
+  "segment": "Cheri, Kumrawat, and Sunder (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Cheri/Kumrawat/Sunder — тема π(y+Cd) не нашлась",
+  "note": "no match; zbMATH «Cheri Sunder» пусто"
+ },
+ {
+  "problem": 1148,
+  "column": "extra_raw",
+  "segment": "Chojecki (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "RESOLVED",
+  "ids": [
+   "arXiv:2603.18087"
+  ],
+  "ref": "Przemek Chojecki «Bounded Representations by $x^2+y^2-z^2$» (2026, arXiv:2603.18087)",
+  "note": "точная тема n=x²+y²−z², автор+год совпали"
+ },
+ {
+  "problem": 1151,
+  "column": "extra_raw",
+  "segment": "Chojecki (2026) (main part)",
+  "anchor": "NO_ANCHOR",
+  "status": "UNRESOLVED",
+  "ids": [],
+  "ref": "Chojecki — тема оператора Лагранжа (величины согласования f на a_i) не совпала с arXiv 2603.18087",
+  "note": "x²+y²−z² видео — 1148, а не 1151; для 1151 работы нет"
+ },
+ {
+  "problem": 1190,
+  "column": "extra_raw",
+  "segment": "Boon Suan Ho and GPT-5.4 Pro (2026)",
+  "anchor": "NO_ANCHOR",
+  "status": "NOT_A_WORK",
+  "ids": [],
+  "ref": "GPT-5.4 Pro — ИИ-атрибуция",
+  "note": "явная ИИ-атрибуция"
+ }
+]

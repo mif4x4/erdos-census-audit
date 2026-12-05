@@ -1,0 +1,367 @@
+{
+ "26|Ruzsa": {
+  "in_thanks": [
+   "Ruzsa"
+  ],
+  "thanks": "Salvatore Mercuri, Imre Ruzsa, GTsoukalas, and Wouter van Doorn"
+ },
+ "31|Wouter van Doorn (2025)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "43|Barreto (2025)": {
+  "in_thanks": [
+   "Barreto"
+  ],
+  "thanks": "Kevin Barreto and Terence Tao"
+ },
+ "105|Xichuan (2025)": {
+  "in_thanks": [
+   "Xichuan"
+  ],
+  "thanks": "Xichuan"
+ },
+ "120|de Reyna (1983)": {
+  "in_thanks": [],
+  "thanks": "Vjekoslav Kovac"
+ },
+ "134|Alon": {
+  "in_thanks": [
+   "Alon"
+  ],
+  "thanks": "Noga Alon"
+ },
+ "202|Boon Suan Ho and GPT-5.4 Pro (2026)": {
+  "in_thanks": [
+   "Ho"
+  ],
+  "thanks": "Ho Boon Suan"
+ },
+ "221|van Doorn (2025)": {
+  "in_thanks": [
+   "van Doorn"
+  ],
+  "thanks": "Wouter van Doorn"
+ },
+ "226|Sato and Rankin (1974)": {
+  "in_thanks": [],
+  "thanks": "Boris Alexeev, Dustin Mixon, and Terence Tao"
+ },
+ "268|Kovač (2024)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "280|Cambie (2025)": {
+  "in_thanks": [
+   "Cambie"
+  ],
+  "thanks": "Stijn Cambie"
+ },
+ "281|Rogers (in Halberstam-Roth (1966))": {
+  "in_thanks": [],
+  "thanks": "Sarosh Adenwalla, KoishiChan, Neel Somani, and Terence Tao"
+ },
+ "283|Barreto, GPT-5.5 Pro, and Price (2026)": {
+  "in_thanks": [
+   "Price"
+  ],
+  "thanks": "Wouter van Doorn and Liam Price"
+ },
+ "296|Hunter and Sawhney": {
+  "in_thanks": [
+   "Hunter",
+   "Sawhney"
+  ],
+  "thanks": "Zachary Hunter and Mehtaab Sawhney"
+ },
+ "330|GPT-5.5 Pro and Turturean (2026)": {
+  "in_thanks": [
+   "Turturean"
+  ],
+  "thanks": "Wouter van Doorn and David Turturean"
+ },
+ "331|Ruzsa": {
+  "in_thanks": [
+   "Ruzsa"
+  ],
+  "thanks": "Imre Ruzsa"
+ },
+ "349|van Doorn (2026)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "350|Ryavec (1974)": {
+  "in_thanks": [],
+  "thanks": "Desmond Weisenberg"
+ },
+ "351|Barreto, GPT-5.5 Pro, and Price (2026)": {
+  "in_thanks": [
+   "Barreto"
+  ],
+  "thanks": "Kevin Barreto, Yael Dillies, Vjekoslav Kovac, and Wouter van Doorn"
+ },
+ "367|van Doorn and Tao (2025)": {
+  "in_thanks": [
+   "van Doorn"
+  ],
+  "thanks": "Wouter van Doorn"
+ },
+ "369|GPT and Yang (2026)": {
+  "in_thanks": [],
+  "thanks": "Cedric Pilatte and SkyYang"
+ },
+ "370|Steinerberger (2025)": {
+  "in_thanks": [
+   "Steinerberger"
+  ],
+  "thanks": "Stefan Steinerberger"
+ },
+ "379|Cambie, Kovač, and Tao (2025)": {
+  "in_thanks": [],
+  "thanks": "marinov"
+ },
+ "392|Tao (2026)": {
+  "in_thanks": [],
+  "thanks": "Stijn Cambie"
+ },
+ "399|Barfield (2025)": {
+  "in_thanks": [
+   "Barfield"
+  ],
+  "thanks": "Jonas Barfield, Stijn Cambie, Zachary Chase, Wouter van Doorn, and Desmond Weisenberg"
+ },
+ "419|Sawhney (2025)": {
+  "in_thanks": [
+   "Sawhney"
+  ],
+  "thanks": "Zachary Chase, Mehtaab Sawhney"
+ },
+ "427|Pilatte": {
+  "in_thanks": [
+   "Pilatte"
+  ],
+  "thanks": "Sarosh Adenwalla and Cedric Pilatte"
+ },
+ "435|Cambie (2025)": {
+  "in_thanks": [
+   "Cambie"
+  ],
+  "thanks": "Boris Alexeev, Stijn Cambie, and Michael Peake"
+ },
+ "457|Tao (2026) (extension of problem)": {
+  "in_thanks": [
+   "Tao"
+  ],
+  "thanks": "Kevin Barreto and Terence Tao"
+ },
+ "459|Cambie (2026)": {
+  "in_thanks": [
+   "Cambie"
+  ],
+  "thanks": "Stijn Cambie"
+ },
+ "476|Alon, Nathanson, and Ruzsa (1995)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "481|Barreto (2025)": {
+  "in_thanks": [
+   "Barreto"
+  ],
+  "thanks": "Ryan Alweiss, Kevin Barreto, Koishi Chan, and Zachary Chase"
+ },
+ "488|Cambie (2025)": {
+  "in_thanks": [
+   "Cambie"
+  ],
+  "thanks": "Boris Alexeev, Stijn Cambie, Wouter van Doorn, and Koizumi"
+ },
+ "493|Seamans (2025)": {
+  "in_thanks": [
+   "Seamans"
+  ],
+  "thanks": "Eli Seamans"
+ },
+ "507|Friedman (2015)": {
+  "in_thanks": [],
+  "thanks": "Mehtaab Sawhney and Desmond Weisenberg"
+ },
+ "524|Sawhney (2025)": {
+  "in_thanks": [],
+  "thanks": "Quanyu Tang"
+ },
+ "537|Ruzsa": {
+  "in_thanks": [],
+  "thanks": "Zach Hunter"
+ },
+ "541|Grynkiewicz (2011)": {
+  "in_thanks": [],
+  "thanks": "Adrian Beker"
+ },
+ "603|Chojecki and GPT-5.4 Pro (2026)": {
+  "in_thanks": [
+   "Chojecki"
+  ],
+  "thanks": "Stijn Cambie, Przemek Chojecki, LouisD, and Desmond Weisenberg"
+ },
+ "618|Alon": {
+  "in_thanks": [
+   "Alon"
+  ],
+  "thanks": "Noga Alon"
+ },
+ "649|Tong": {
+  "in_thanks": [
+   "Tong"
+  ],
+  "thanks": "Euro Vidal Sampaio and Alan Tong"
+ },
+ "649|Sampaio": {
+  "in_thanks": [
+   "Sampaio"
+  ],
+  "thanks": "Euro Vidal Sampaio and Alan Tong"
+ },
+ "679|DottedCalculator (2025)": {
+  "in_thanks": [
+   "DottedCalculator"
+  ],
+  "thanks": "DottedCalculator"
+ },
+ "729|Aristotle, Barreto, and GPT-5.2 Pro (2026) (full solution to [728])": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "750|Chojecki and GPT-5.5 Pro (2026)": {
+  "in_thanks": [
+   "Chojecki"
+  ],
+  "thanks": "Stijn Cambie, Przemek Chojecki, and Mark Sellke"
+ },
+ "765|Aigner and Ziegler (1998)": {
+  "in_thanks": [],
+  "thanks": "Rishika Agrawal, Alfaiz, Wouter van Doorn, and Zach Hunter"
+ },
+ "783|Tao (2026)": {
+  "in_thanks": [
+   "Tao"
+  ],
+  "thanks": "Przemek Chojeckl, Wouter van Doorn, Zach Hunter, and Terence Tao"
+ },
+ "785|Narkiewicz (1959/60)": {
+  "in_thanks": [],
+  "thanks": "Alfaiz and Wouter van Doorn"
+ },
+ "788|Hunter (2025)": {
+  "in_thanks": [
+   "Hunter"
+  ],
+  "thanks": "Sarosh Adenwalla, Zach Hunter, Mark Sellke, and Neel Somani"
+ },
+ "794|Harris (2025)": {
+  "in_thanks": [
+   "Harris"
+  ],
+  "thanks": "Rishika Agrawal, Jozsef Balogh, and Phillip Harris"
+ },
+ "844|Weisenberg": {
+  "in_thanks": [
+   "Weisenberg"
+  ],
+  "thanks": "Desmond Weisenberg"
+ },
+ "848|Sawhney (2025)": {
+  "in_thanks": [],
+  "thanks": "Boris Alexeev, Wouter van Doorn, and Desmond Weisenberg"
+ },
+ "898|Barrow and Mordell (1937)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "947|Mirsky and Newman": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "947|Davenport and Rado": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "951|Barreto, GPT-5.2 Pro, and Price (2026)": {
+  "in_thanks": [
+   "Barreto"
+  ],
+  "thanks": "Kevin Barreto, Leeham, and Terence Tao"
+ },
+ "951|GPT-5.2 Thinking and Sothanaphan (2026) (solution to variant problem)": {
+  "in_thanks": [],
+  "thanks": "Kevin Barreto, Leeham, and Terence Tao"
+ },
+ "1004|Pollack, Pomerance, and Treviño (2013)": {
+  "in_thanks": [],
+  "thanks": "onetwothreefour"
+ },
+ "1022|KoishiChan (2025)": {
+  "in_thanks": [
+   "KoishiChan"
+  ],
+  "thanks": "KoishiChan and Terence Tao"
+ },
+ "1023|Kleitman (1971)": {
+  "in_thanks": [],
+  "thanks": "Stijn Cambie and Zach Hunter"
+ },
+ "1026|Tidor, Wang, and Yang (2016)": {
+  "in_thanks": [],
+  "thanks": "Boris Alexeev, Stijn Cambie, Koishi Chan, Terence Tao, Wouter van Doorn, and Desmond Weisenberg"
+ },
+ "1032|Luo, Ma, and Yang (2023)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "1034|Ma and Tang (2025)": {
+  "in_thanks": [
+   "Tang"
+  ],
+  "thanks": "Quanyu Tang"
+ },
+ "1037|Cambie, Chan, and Hunter (2025)": {
+  "in_thanks": [
+   "Cambie",
+   "Chan",
+   "Hunter"
+  ],
+  "thanks": "Stijn Cambie, Koishi Chan, Zach Hunter, and Mehtaab Sawhney"
+ },
+ "1044|Tang (2026)": {
+  "in_thanks": [
+   "Tang"
+  ],
+  "thanks": "Quanyu Tang"
+ },
+ "1071|Danzer": {
+  "in_thanks": [],
+  "thanks": "Boris Alexeev and Wouter van Doorn"
+ },
+ "1071|Alexeev (2026)": {
+  "in_thanks": [
+   "Alexeev"
+  ],
+  "thanks": "Boris Alexeev and Wouter van Doorn"
+ },
+ "1138|Cheri, Kumrawat, and Sunder (2026)": {
+  "in_thanks": [],
+  "thanks": "Stijn Cambie, Wouter van Doorn, and Terence Tao"
+ },
+ "1148|Chojecki (2026)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "1151|Chojecki (2026) (main part)": {
+  "in_thanks": [],
+  "thanks": ""
+ },
+ "1190|Boon Suan Ho and GPT-5.4 Pro (2026)": {
+  "in_thanks": [],
+  "thanks": ""
+ }
+}

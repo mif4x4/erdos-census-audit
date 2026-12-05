@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite it as below."
+type: dataset
+title: "Measuring the Gap in Declarative Math Catalogs: Independent Literature and Provenance Audit of the Erdos Problems Census"
+abstract: >-
+  Pre-registered audit of 405 Erdos Problems census records under the Codity framework.
+  Of 212 records in the resolvable denominator, 145 (68.4 %) resolved against external
+  bibliographic sources and 39 (18.4 %) were honestly coded UNRESOLVED, well inside the
+  pre-registered 40 % stop line. The principal finding concerns catalog integrity rather
+  than resolution: 45 knowledge-branch entries are census_defect records caused by personal
+  acknowledgements leaking into the bibliographic column, and 13 attributions are not
+  publications at all but AI-attributed model names and online handles. Every reported
+  number ships with the per-record data needed to recompute it.
+authors:
+  - name: "mif4x4"
+    given-names: "Mikhail"
+    family-names: "Dyachkov"
+version: "1.0.0"
+date-released: "2026-12-04"
+year: 2026
+url: "https://github.com/mif4x4/erdos-census-audit"
+repository-code: "https://github.com/mif4x4/erdos-census-audit"
+keywords:
+  - research integrity
+  - bibliographic audit
+  - Erdos problems
+  - provenance
+  - AI attribution
+  - reproducibility
+  - dataset
+references:
+  - type: software
+    title: "Codity v1.0.0 - base specification"
+    doi: "10.5281/zenodo.23681953"
+license: Apache-2.0

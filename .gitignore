@@ -1,0 +1,9 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+
+# Python bytecode (if anyone runs the checks locally)
+__pycache__/
+*.pyc

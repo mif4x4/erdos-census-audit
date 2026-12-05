@@ -1,0 +1,4977 @@
+{
+ "summary": {
+  "n_total_records": 405,
+  "n_resolved": 145,
+  "n_unresolved": 39,
+  "n_conflict": 0,
+  "n_not_a_work": 28,
+  "n_no_reference": 173,
+  "n_excluded_1b": 20,
+  "n_denom_212_with_ref": 212,
+  "resolved_within_212": 145,
+  "ratio_resolved_212": 0.684,
+  "seg_summary": {
+   "RESOLVED": 159,
+   "UNRESOLVED": 48,
+   "NOT_A_WORK": 41
+  }
+ },
+ "records": [
+  {
+   "problem": 7,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 11,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 12,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős and Sárközy (1970)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ErSa70"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 16,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chen (2023)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ch23"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 21,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 24,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Grzesik (2012)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Gr12"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 25,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 26,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Ruzsa",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Ruzsa — в «Additional thanks to», публикации по теме «делители вида a+k» нет",
+     "note": "личное замечание (thanks-to); кандидаты Ruzsa — суммы-множества, не делители"
+    },
+    {
+     "segment": "Ruzsa",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Ruzsa — в «Additional thanks to», публикации по теме «делители вида a+k» нет",
+     "note": "личное замечание (thanks-to); кандидаты Ruzsa — суммы-множества, не делители"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 31,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Lorentz (1954)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Lo54"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Wouter van Doorn (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "van Doorn — нет публикации по «A+B = все целые при B плотности 0»",
+     "note": "у ван Дорна много arXiv, но точной работы по этому утверждению не найдено"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 34,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Konieczny (2015)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko15"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 35,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 36,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 38,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "GPT-5.5 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 42,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "GPT-5.5 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 43,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Barreto (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Barreto — в thanks-to; кандидаты — крипто/ИИ, не сидоновы суммы",
+     "note": "личное замечание (thanks-to)"
+    },
+    {
+     "segment": "Barreto (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Barreto — в thanks-to; кандидаты — крипто/ИИ, не сидоновы суммы",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 51,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 52,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 56,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ahlswede and Khachatrian (1995)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "AhKh94",
+      "AhKh95"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 66,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 71,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bollobás (1977)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Bo77"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 75,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős, Hajnal, and Szemerédi (1982)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "EHS82"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 81,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 90,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "OpenAI internal model (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 93,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Altman (1963)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Al63"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 94,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Lefmann and Thiele (1995)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "LeTh95"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 105,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Xichuan (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Xichuan — в thanks-to; публикации нет",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 106,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Baek, Koizumi, and Ueoro (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BKU24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 115,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Eremenko and Lempert (1994)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ErLe94"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 120,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "de Reyna (1983)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "0532.28001"
+     ],
+     "ref": "Arias de Reyna, J. «Some results connected with a problem of Erdős. III» (1983)",
+     "note": "zbMATH точный год 1983, задача Эрдёша; автор+год подтверждены"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 124,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 125,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 134,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Alon",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Alon — в thanks-to; кандидаты-графы не совпали по задачам",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 138,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 150,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bradač (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Br24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 152,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 154,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Lindström (1998)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Li98"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 164,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Alexeev, Barreto, Li, Lichtman, Price, Shah, Tang, and Tao (2026)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ABLLPSTT26"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 165,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Hefty, Horn, King and Pfender (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "HHKP25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 167,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 176,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 178,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Beck (1981)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Be81"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 188,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 189,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kovač (2023)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko23"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 192,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Keränen (1992)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ke92"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 194,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ardal, Brown, and Jungić (2011)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ABJ11"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 198,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Baumgartner (1975)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ba75"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Baumgartner (1975)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ba75"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 199,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Baumgartner (1975)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ba75"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 202,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Boon Suan Ho and GPT-5.4 Pro (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.4 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция в ссылке ценза"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 204,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Adenwalla (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ad25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 205,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 206,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kovač (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko24b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 209,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Escudero (2016)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Es16"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 214,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Juhász (1979)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ju79"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 218,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 221,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ruzsa (1972)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ru72"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "van Doorn (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "van Doorn — нет работы по «все большие целые = 2^k+a при |A|≤N/log N»",
+     "note": "тема (степени двойки + A) не совпала с arXiv ван Дорна"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 223,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 224,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Danzer and Grünbaum (1962)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "DaGr62"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 226,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Sato and Rankin (1974)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "0275.30020"
+     ],
+     "ref": "Sato, D. & Rankin, S. «Entire functions mapping countable dense subsets of the reals onto each other» (1974)",
+     "note": "точный год 1974, тема «entire non-linear» накрепко совпадает"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 229,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Barth and Schneider (1972)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BaSc72"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 231,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Keränen (1992)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ke92"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 233,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 237,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chen and Ding (2022)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ChDi22"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 246,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Birch (1959)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Bi59"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 251,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 258,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Tao and Teräväinen (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "TaTe25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "GPT-5.4 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 259,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chen and Ruzsa (1999)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ChRu99"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 263,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 264,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kovač and Tao (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "KoTa24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 268,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kovač (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko24"
+     ],
+     "ref": "Kovač, V. «On the set of points represented by harmonic subseries» (2024, ключ сайта Ko24)",
+     "note": "EXACT2 разрешён по теме: задача = гармонические подряды, Ko24 (а не KoTa24 про Ahmes-ряды)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 275,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Balister, Bollobas, Morris, Sahasrabudhe, and Tiba (2020)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BBMST20b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 280,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Cambie — в thanks-to; кандидаты — графы, тема покрытия не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 281,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Davenport and Erdős (1936)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "DaEr36"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Rogers (in Halberstam-Roth (1966))",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "0141.04405"
+     ],
+     "ref": "Halberstam, H. & Roth, K.F. «Sequences. Vol. I» (1966) — глава о покрывающих системах (вкл. Rogers)",
+     "note": "книга-первоисточник по покрывающим системам; Zbl 0141.04405, год 1966"
+    },
+    {
+     "segment": "GPT-5.2 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    },
+    {
+     "segment": "GPT-5.2 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 283,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "vD25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Barreto, GPT-5.5 Pro, and Price (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 288,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 290,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "vD24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 296,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Hunter and Sawhney",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Hunter–Sawhney — тема k(N) разбиений на 1/n=1 близка к unit fractions, но точной работы нет",
+     "note": "в thanks-to; Liu–Sawhney unit fractions 2026 смежно, не точно"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 303,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Brown and Rödl (1991)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BrRo91"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 306,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 314,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Lim and Steinerberger (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "LiSt24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 315,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kamio (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ka25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 325,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 326,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 327,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 328,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Nešetřil and Rödl (1985)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "NeRo85"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 330,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "GPT-5.5 Pro and Turturean (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 331,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Ruzsa",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Ruzsa — в thanks-to; кандидаты-суммемножества, тема a_1−a_2=b_1−b_2 не совпала",
+     "note": "личное замечание (thanks-to); близкая аддитивная тематика без точной работы"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 333,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 337,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ruzsa and Turjányi (1985)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "RT85",
+      "Tu84"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 339,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 342,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 345,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 346,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 347,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 349,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "van Doorn — нет работы по «⌊tα^n⌋ complete»",
+     "note": "полные последовательности; точной работы не найдено"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 350,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Ryavec (1974)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Ryavec — кандидаты аддитив. теория, но работы по «dissociated ∑1/n<2» нет",
+     "note": "сильная кандидатура не подтверждена по названию"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 351,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Barreto, GPT-5.5 Pro, and Price (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 352,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 353,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kovač and Predojević (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko23",
+      "KoPr24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    },
+    {
+     "segment": "Koizumi (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 354,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 355,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn and Kovač (2025) (almost the entirety)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "DoKo25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 358,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 363,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ulas (2005)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ul05"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 366,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 367,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn and Tao (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "van Doorn–Tao — нет работы по произведению B_2-частей",
+     "note": "тема (2-full part) не совпала"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 368,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Pólya (1918)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Po18"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 369,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "GPT and Yang (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 370,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Steinerberger (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Steinerberger — в thanks-to; кандидаты — графы/оценки, не большие простые делители",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 374,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 379,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie, Kovač, and Tao (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "нет кол-ва; тема S(n) (p^S||C(n,k)) не совпала с кандидатами",
+     "note": "авторы в thanks-to разнородно; цельной работы не найдено"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 380,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 387,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 388,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 390,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 392,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Tao (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Tao — нет работы по A(n) (n! = a_1…a_t, факторы ≤n²)",
+     "note": "тема (малофакторное представление n!) не совпала с arXiv Тао"
+    },
+    {
+     "segment": "Tao (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Tao — нет работы по A(n) (n! = a_1…a_t, факторы ≤n²)",
+     "note": "тема (малофакторное представление n!) не совпала с arXiv Тао"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 393,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 396,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "OEIS sequence",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 397,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: UNRESOLVED)"
+  },
+  {
+   "problem": 399,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Barfield (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Barfield (Jonas) — в thanks-to; zbMATH пусто, публикации нет",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 400,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 401,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 403,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Unspecified",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 411,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 415,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 418,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Browkin and Schinzel (1995)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BrSc95"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 419,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Sawhney (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Sawhney — в thanks-to; кандидаты не про τ((n+1)!)/τ(n!)",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 423,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 425,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős (1938)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Er38",
+      "Er68"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 426,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bradač and Christoph (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BrCh24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 427,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Pilatte",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Pilatte — кандидаты (Chowla, Roth), тема «сумма последовательных простых ≡0 mod d» не совпала",
+     "note": "возможно замечание; цельной работы нет"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 429,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Weisenberg (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "We24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 432,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 433,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Dixmier (1990)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Di90"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 434,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Continued from [433] formalization",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 435,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Cambie — в thanks-to; тема биномиальных сумм не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 441,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chen and Dai (2007)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ChDa07",
+      "DaCh06"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 443,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Hegyvári (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "He25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 447,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kleitman (1971)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Kl71"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 451,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 453,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Pomerance (1979)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Po79"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 456,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 457,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Tao (2026) (extension of problem)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Tao — расширение задачи, публикации нет",
+     "note": "расширение проблемы, не отдельная работа"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 459,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Cambie — тема f(u) (простые делят uv) не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 460,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 464,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "de Mathan (1980)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "dM80"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 476,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Alon, Nathanson, and Ruzsa (1995)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "0861.11006",
+      "0849.11081"
+     ],
+     "ref": "Alon–Nathanson–Ruzsa «The polynomial method and restricted sums of congruence classes» (1996/95)",
+     "note": "«restricted sums of congruence classes» = предмет задачи 476; год 95/96 shift"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 477,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 480,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chung and Graham (1984)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ChGr84"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 481,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Barreto (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Barreto — в thanks-to; тема T(A) не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 484,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős, Sárközy, and Sós (1989)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ESS89"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 487,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kleitman (1971)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Kl71"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 488,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Cambie — тема плотности делимости не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 490,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Szemerédi (1976)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Sz76"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 493,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Seamans (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Seamans (Eli) — в thanks-to; zbMATH пусто, публикации нет",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 494,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 497,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kleitman (1969)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Kl69"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 498,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kleitman (1965)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Kl65"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 499,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Marcus and Minc (1962)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "MaMi62"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 501,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 502,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Petrov and Pohoata (2021)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "PePo21"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 503,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 505,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kahn and Kalai (1993)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "KaKa93"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 507,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Friedman (2015)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Friedman Avner — биология; тема «Heilbronn triangle» не совпала",
+     "note": "кандидат-однофамилец не по теме"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 512,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "McGehee, Pigno, and Smith (1981)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "MPS81"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 513,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "He and Tang (2026)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "HeTa26"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Numerical certificate",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 514,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 515,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 516,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 519,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Atkinson (1961)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "At61b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 521,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 524,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Sawhney (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Sawhney — тема M_n(t) (двоичное разложение/макс тригонометр.) не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 533,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 535,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 536,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 537,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Ruzsa",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Ruzsa — тема a_1p_1=a_2p_2=a_3p_3 (умножение на простые) не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 539,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 540,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Szemerédi (1970)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Sz70"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 541,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Grynkiewicz (2011)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "1285.11124",
+      "1253.11101"
+     ],
+     "ref": "Grynkiewicz «Inverse additive problems…» / «Structural additive theory» (2010–2011)",
+     "note": "ноль-суммовая теория = предмет; автор+год близки, тема совпадает"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 543,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 550,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 559,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 574,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 575,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 582,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Folkman (1970)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Fo70"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 591,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 593,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 598,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 602,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 603,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Chojecki and GPT-5.4 Pro (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.4 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 610,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 613,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Pikhurko (2001)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Pi01"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 616,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 618,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Alon",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Alon — в thanks-to; кандидаты-графы, тема h_2(G) не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 619,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 621,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Norin and Sun (2016)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "NoSu16"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 623,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 629,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: UNRESOLVED)"
+  },
+  {
+   "problem": 635,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 639,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Keevash and Sudakov (2004)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "KeSu04"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 645,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Brown and Landman (1999)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BrLa99"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 646,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Berend (1997)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Be97"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 647,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 648,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ca25b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 649,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Tong",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Tong — кандидаты врем. ряды; тема P(n) и P(n+1) не совпала",
+     "note": "no match"
+    },
+    {
+     "segment": "Sampaio",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Sampaio — кандидаты анализ/вычислит.; тема P(n),P(n+1) не совпала",
+     "note": "no match"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 650,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős and Selfridge (1978)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Er78"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "He, Li and Tang (2026)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "VLT26"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Numerical optimization",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 652,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 654,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 658,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Solymosi (2004)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "So04"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 659,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 666,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chung (1992)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ch92"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Brouwer, Dejter, and Thomassen (1993)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BDT93"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 671,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 672,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 675,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 678,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ca24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 679,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "DottedCalculator (2025)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "никнейм-комментатор сайта",
+     "note": "«DottedCalculator» — онлайн-никнейм, в thanks-to"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 684,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 686,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 689,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 690,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 692,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ca25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 694,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "GPT-5.5 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 696,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 698,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bergman (2011)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Be11"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 705,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 707,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Hall (1947)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ha47"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 716,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ruzsa and Szemerédi (1978)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "RuSz78"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 728,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 729,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Aristotle, Barreto, and GPT-5.2 Pro (2026) (full solution to [728])",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.2 Pro — ИИ-атрибуция (+ никнейм Aristotle)",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 730,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 731,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 737,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 741,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 749,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 750,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Chojecki and GPT-5.5 Pro (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.5 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 751,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bondy and Vince (1998)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BoVi98"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 753,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Alon (1992)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Al92"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 756,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bhowmick (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Bh24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 760,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Alon, Krivelevich, and Sudakov (1997)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "AKS97"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 762,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Steiner (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "St24b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 765,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Aigner and Ziegler (1998)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "0905.00001"
+     ],
+     "ref": "Aigner, M. & Ziegler, G. «Proofs from THE BOOK» (1998) — изложение результата о ex(n;C4)",
+     "note": "книга 1998, содержит доказательство для ex(n;C4); год 1998 exact"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 768,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 775,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Gao (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ga25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 776,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 783,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "GPT-5.2 (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    },
+    {
+     "segment": "Tao (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Tao — тема A попарно взаимно простое, ∑1/n≤C не совпала",
+     "note": "personal/extension"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 785,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Narkiewicz (1959/60)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "0093.05004"
+     ],
+     "ref": "Narkiewicz, W. «Remarks on a conjecture of Hanani in additive number theory» (1960)",
+     "note": "аддитивная теория, автор Narkiewicz 1960 (ценз 1959/60 — shift отчётный)"
+    },
+    {
+     "segment": "Ruzsa (2015)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ru17"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 788,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Hunter (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Hunter (Zach) — тема f(n), c_1+c_2∉B не совпала с кандидатами",
+     "note": "личное замечание (thanks-to)"
+    },
+    {
+     "segment": "GPT-5.2 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 793,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 794,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Harris (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Harris — тема 3-однородной гиперграфики не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 798,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Alon (1991)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Al91"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 811,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 818,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Solymosi (2009)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "So09d"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 819,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 822,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 827,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 829,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 835,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Likely folklore",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 836,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 844,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chvátal (1974)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ch74"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Weisenberg",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Weisenberg — тема «ab не squarefree» не совпала с его работами",
+     "note": "личное замечание (thanks-to); близкие работы про Erdős–Graham, не про квадраты"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 845,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn and Everts (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "vDEv25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 846,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Reiher, Rödl, and Sales (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "RRS24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "DeepMind prover agent (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 847,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 848,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Sawhney (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Sawhney — тема «ab+1 не squarefree, n≡7 mod 25» не совпала",
+     "note": "личное замечание (thanks-to)"
+    },
+    {
+     "segment": "Sawhney (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Sawhney — тема «ab+1 не squarefree, n≡7 mod 25» не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 851,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: UNRESOLVED)"
+  },
+  {
+   "problem": 852,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 856,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 858,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 862,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Saxton and Thomason (2015)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "SaTh15"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 863,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 865,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 866,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 867,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Freud (1993)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Fr93"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 868,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős and Nathanson (1989)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ErNa89"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 870,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 871,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős and Nathanson (1989)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ErNa88",
+      "ErNa89"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 872,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 873,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 875,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 888,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 896,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 897,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 898,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Barrow and Mordell (1937)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Barrow-Mordell — кандидаты не совпали по теме геометрич. неравенства",
+     "note": "нет уверенной работы 1937 по теме"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 903,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 904,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bollobás and Nikiforov (2005)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BoNi05"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 905,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Khadžiivanov and Nikiforov (1979)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "KhNi79"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 906,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 907,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "de Bruijn (1951)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "dB51"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 914,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Kierstead and Kostochka (2008)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "KiKo08"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 915,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 923,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Rödl (1977)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ro77"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 927,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Spencer (1971)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Sp71"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 931,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 935,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: UNRESOLVED)"
+  },
+  {
+   "problem": 942,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Erdős (unpublished, 1976)",
+     "kind": "UNPUBLISHED",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 943,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 947,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Mirsky and Newman",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "MR-классика"
+     ],
+     "ref": "Теорема Мирского–Ньюмана о несуществовании точного покрывающего порыва (Mirsky 1954; Newman 1964)",
+     "note": "классическая теорема, задача сама и есть её формулировка; стандартная библиография"
+    },
+    {
+     "segment": "Davenport and Rado",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "MR-классика"
+     ],
+     "ref": "Теорема Дэвенпорта–Радо о точной покрывающей системе",
+     "note": "классическая атрибуция в контексте покрывающих систем; стандартная библиография"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 948,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős and Galvin (1991)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ErGa91"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 949,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 951,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Barreto, GPT-5.2 Pro, and Price (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.2 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    },
+    {
+     "segment": "GPT-5.2 Thinking and Sothanaphan (2026) (solution to variant problem)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.2 Thinking — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 953,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 956,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 958,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Clemen, Dumitrescu, and Liu (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "CDL25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Clemen, Dumitrescu, and Liu (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "CDL25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 960,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 963,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 964,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Eberhard (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Eb25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 965,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 966,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Spencer (unpublished)",
+     "kind": "UNPUBLISHED",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 967,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Yip (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Yi25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 971,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 974,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Tijdeman (1966)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ti66"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 976,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 983,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 985,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 986,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bradač (2026)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Br26"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 987,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 990,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "OpenAI internal model (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 992,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 995,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 996,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 997,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 1000,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Haight",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ha"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1004,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Pollack, Pomerance, and Treviño (2013)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "1348.11003"
+     ],
+     "ref": "Pollack–Pomerance–Treviño «Sets of monotonicity for Euler's totient function» (2013)",
+     "note": "YEAR_MISMATCH_ONLY — ложный: zbMATH 1348.11003 год 2013 exact, полное авторство, тема φ(n+k) ровно"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1007,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "House (2013)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ho13"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Chaffee and Noble (2016)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ChNo16"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "House (2013)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ho13"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1008,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Conlon, Fox, and Sudakov (2014)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "CFS14b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1011,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1014,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1016,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1019,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1021,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1022,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "KoishiChan (2025)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "никнейм-комментатор сайта",
+     "note": "«KoishiChan» — онлайн-никнейм, в thanks-to"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1023,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Kleitman (1971)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Kleitman — кандидаты (Dedekind, Littlewood-Offord) не про union-free F(n)",
+     "note": "нет точной работы по union-free семействам"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1026,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Tidor, Wang, and Yang (2016)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "arXiv:1608.04153"
+     ],
+     "ref": "Tidor–Wang–Yang «1-color-avoiding paths, special tournaments, and incidence geometry» (2016, arXiv:1608.04153)",
+     "note": "об авторах+год совпали (2016), тема монотонных/последовательных структур"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1028,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Erdős (1963)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Er63d",
+      "ErSp71"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    },
+    {
+     "segment": "Erdős and Spencer (1971)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Er71",
+      "ErSp71"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1032,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Luo, Ma, and Yang (2023)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "1551.05187"
+     ],
+     "ref": "Luo, C., Ma, J., Yang, T. «On the maximum number of edges in $k$-critical graphs» (2023)",
+     "note": "тема хроматически-критических графов, авторы+год совпали (2023)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1033,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1034,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Ma and Tang (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Ma/Tang — кандидаты не совпали по теме треугольника T и n²/4",
+     "note": "no match"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1036,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Shelah (1998)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Sh98"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1037,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cambie, Chan, and Hunter (2025)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Cambie — кандидаты-графы, тема степеней ≤ дважды и тривиальн. подграфа не совпала",
+     "note": "no match"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1038,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1039,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "GPT-5.5 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    },
+    {
+     "segment": "GPT-5.5 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1040,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1041,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1043,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Pommerenke (1961)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Po59",
+      "Po61"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    },
+    {
+     "segment": "Pommerenke (1961)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Po59",
+      "Po61"
+     ],
+     "ref": "",
+     "note": "ANCHOR_AMBIGUOUS_EXACT1 (точный год+авторство)"
+    },
+    {
+     "segment": "Aristotle",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1044,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Tang (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Tang (Dun?) — тема |Λ(f)| границ компонент не совпала",
+     "note": "no match"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1047,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Goodman (1966)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Go66"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1048,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Pommerenke (1961)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Po61"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Pommerenke (1961)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Po61"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1051,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1054,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1061,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1062,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1067,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Bowler and Pitz (2024)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BoPi24"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1070,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1071,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Danzer",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Danzer — кандидаты про выпуклые тела/Пенроузы, тема непересекающихся отрезков в квадрате не совпала",
+     "note": "близко, но точной работы нет"
+    },
+    {
+     "segment": "Alexeev (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Alexeev — тема отрезков в квадрате не совпала",
+     "note": "личное замечание (thanks-to)"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1079,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1080,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "De Caen and Székely (1992)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "DeSz92"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1082,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 1084,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1089,
+   "status": "EXCLUDED_1B",
+   "segments": [],
+   "note": "разобрано в фазе 1Б (1Б-статус: RESOLVED)"
+  },
+  {
+   "problem": 1090,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Graham and Selfridge (unpublished, ~1975)",
+     "kind": "UNPUBLISHED",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1091,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1092,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1095,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Ecklund, Erdős, and Selfridge (1975)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "EES74"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    },
+    {
+     "segment": "Konyagin (1999)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ko99b"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1097,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Lemm (2015)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Le15"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1098,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Neumann (1976)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Ne76"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1099,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1101,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1102,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "van Doorn and Tao (2025)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "vDTa25"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1105,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1121,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Goodman and Goodman (1945)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "GoGo45"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1123,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1124,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1125,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Laczkovich (1984)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "La84"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1126,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "de Bruijn (1966)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "dB66"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1129,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1130,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1131,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1132,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1133,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1134,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Unspecified",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1136,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Müller (2011)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "Mu11"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1138,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Cheri, Kumrawat, and Sunder (2026)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Cheri/Kumrawat/Sunder — тема π(y+Cd) не нашлась",
+     "note": "no match; zbMATH «Cheri Sunder» пусто"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1139,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1141,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "OpenAI internal model (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1143,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1147,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1148,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Chojecki (2026)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "arXiv:2603.18087"
+     ],
+     "ref": "Przemek Chojecki «Bounded Representations by $x^2+y^2-z^2$» (2026, arXiv:2603.18087)",
+     "note": "точная тема n=x²+y²−z², автор+год совпали"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1150,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1151,
+   "status": "UNRESOLVED",
+   "segments": [
+    {
+     "segment": "Chojecki (2026) (main part)",
+     "kind": "WORK",
+     "seg_status": "UNRESOLVED",
+     "ids": [],
+     "ref": "Chojecki — тема оператора Лагранжа (величины согласования f на a_i) не совпала с arXiv 2603.18087",
+     "note": "x²+y²−z² видео — 1148, а не 1151; для 1151 работы нет"
+    }
+   ],
+   "note": "ни одна ссылка не подтверждена работой"
+  },
+  {
+   "problem": 1153,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1154,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1161,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1177,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1183,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1187,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Trivial (second part)",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1190,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Boon Suan Ho and GPT-5.4 Pro (2026)",
+     "kind": "WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "GPT-5.4 Pro — ИИ-атрибуция",
+     "note": "явная ИИ-атрибуция"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1193,
+   "status": "NOT_A_WORK",
+   "segments": [
+    {
+     "segment": "Trivial",
+     "kind": "NOT_WORK",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    }
+   ],
+   "note": "все ссылки — ИИ/никнеймы/не-работы"
+  },
+  {
+   "problem": 1194,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1195,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1196,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "GPT-5.4 Pro (2026)",
+     "kind": "AI",
+     "seg_status": "NOT_A_WORK",
+     "ids": [],
+     "ref": "",
+     "note": "не-работа (ИИ/никнейм/олимпиада/неопубл.)"
+    },
+    {
+     "segment": "Tao (2026)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "ABLLPSTT26"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1197,
+   "status": "RESOLVED",
+   "segments": [
+    {
+     "segment": "Buczolich and Mauldin (1999)",
+     "kind": "WORK",
+     "seg_status": "RESOLVED",
+     "ids": [
+      "BuMa99"
+     ],
+     "ref": "",
+     "note": "ANCHOR_UNIQUE (сайт)"
+    }
+   ],
+   "note": "есть подтверждённая работа"
+  },
+  {
+   "problem": 1198,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1201,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1202,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1208,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1209,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1216,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  },
+  {
+   "problem": 1217,
+   "status": "NO_REFERENCE",
+   "segments": [],
+   "note": "ссылок в цензе нет"
+  }
+ ]
+}
