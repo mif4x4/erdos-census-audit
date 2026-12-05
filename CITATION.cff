@@ -12,14 +12,23 @@ abstract: >-
   publications at all but AI-attributed model names and online handles. Every reported
   number ships with the per-record data needed to recompute it.
 authors:
-  - name: "mif4x4"
+  - name: "Dyachkov, Mikhail"
     given-names: "Mikhail"
     family-names: "Dyachkov"
+    alias: "mif4x4"
 version: "1.0.0"
 date-released: "2026-12-04"
 year: 2026
 url: "https://github.com/mif4x4/erdos-census-audit"
 repository-code: "https://github.com/mif4x4/erdos-census-audit"
+doi: "10.5281/zenodo.24860711"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24860711"
+    description: "Concept DOI - always resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.24860712"
+    description: "Version DOI - v1.0.0 as archived"
 keywords:
   - research integrity
   - bibliographic audit

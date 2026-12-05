@@ -3,6 +3,7 @@
 **Independent Literature & Provenance Audit of the Erdős Problems Census**
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24860711.svg)](https://doi.org/10.5281/zenodo.24860711)
 [![Codity](https://img.shields.io/badge/framework-Codity%20v1.0.0-informational)](https://doi.org/10.5281/zenodo.23681953)
 
 **Pre-registered audit of 405 Erdős Problems census records** under the Codity framework:
@@ -202,6 +203,11 @@ historical reproducibility, not as a requirement.
 **Integrity.** `MANIFEST_SHA256.txt` lists every file with its SHA-256 as committed (LF line
 endings, `.gitattributes` set to `* -text`), so hashes survive a clone on any platform. Verify with
 `sha256sum -c MANIFEST_SHA256.txt`.
+
+## Citation
+
+**DOI: [10.5281/zenodo.24860711](https://doi.org/10.5281/zenodo.24860711)** (concept DOI, always resolves to the latest version).
+Version v1.0.0 is archived as [10.5281/zenodo.24860712](https://doi.org/10.5281/zenodo.24860712).
 
 ## Related Audits & Citation
 
